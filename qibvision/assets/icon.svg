@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A2A55"/>
+      <stop offset="0.55" stop-color="#0F1A3A"/>
+      <stop offset="1" stop-color="#0B1226"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.42" cy="0.40" r="0.55">
+      <stop offset="0" stop-color="#3B7BEA" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3B7BEA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- rounded tile -->
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#bg)"/>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#glow)"/>
+  <rect x="9" y="9" width="238" height="238" rx="54" fill="none" stroke="#27325A" stroke-width="2"/>
+  <!-- QibCode mark: blue ring + red tail (brand colours #3B7BEA / #F26B74), scaled from the 48px wordmark icon -->
+  <g transform="translate(26 26) scale(4.25)" fill="none" stroke-width="7" stroke-linecap="round">
+    <circle cx="22" cy="22" r="15" stroke="#3B7BEA"/>
+    <path d="M30 30 38 38" stroke="#F26B74"/>
+  </g>
+  <!-- vision cue: lens dot in the ring -->
+  <circle cx="119.5" cy="119.5" r="11" fill="#EEF1F8" opacity="0.92"/>
+  <circle cx="115" cy="115" r="3.5" fill="#0B1226" opacity="0.55"/>
+</svg>

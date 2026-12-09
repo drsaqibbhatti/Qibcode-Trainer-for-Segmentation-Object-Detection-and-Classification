@@ -1,0 +1,13 @@
+# GUI + labeling
+PySide6>=6.5
+numpy
+opencv-python
+pillow
+pycocotools        # optional (faster RLE); a pure-python fallback is built in
+# training / inference (same as the repository scripts)
+torch
+torchvision
+timm               # needed by model/hvs_clsV1.py (classification)
+matplotlib
+tqdm
+onnx               # optional, detection ONNX / .dom export
